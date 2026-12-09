@@ -1,4 +1,16 @@
-<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://hongcheon-pump.netlify.app/</loc></url><url><loc>https://hongcheon-pump.netlify.app/guides/breaker/</loc></url><url><loc>https://hongcheon-pump.netlify.app/guides/low-pressure/</loc></url><url><loc>https://hongcheon-pump.netlify.app/guides/breaker-trips/</loc></url><url><loc>https://hongcheon-pump.netlify.app/guides/water-stopped/</loc></url><url><loc>https://hongcheon-pump.netlify.app/guides/frequent-cycling/</loc></url><url><loc>https://hongcheon-pump.netlify.app/guides/pressure-tank/</loc></url><url><loc>https://hongcheon-pump.netlify.app/guides/cycling/</loc></url><url><loc>https://hongcheon-pump.netlify.app/guides/inverter/</loc></url><url><loc>https://hongcheon-pump.netlify.app/guides/freezing/</loc></url><url><loc>https://hongcheon-pump.netlify.app/used-motors/</loc></url><url><loc>https://hongcheon-pump.netlify.app/membership/</loc></url>  <url><loc>https://hongcheon-pump.netlify.app/cases/hongcheon-bukbang-check-valve/</loc></url>
-  <url><loc>https://hongcheon-pump.netlify.app/cases/hongcheon-nam-insulation/</loc></url>
-  <url><loc>https://hongcheon-pump.netlify.app/cases/hongcheon-naechon-check-valve-inverter/</loc></url>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://hongcheon-pump.netlify.app/</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://hongcheon-pump.netlify.app/guides/water-stopped/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://hongcheon-pump.netlify.app/guides/breaker-trips/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://hongcheon-pump.netlify.app/guides/frequent-cycling/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://hongcheon-pump.netlify.app/guides/low-pressure/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://hongcheon-pump.netlify.app/guides/pressure-tank/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://hongcheon-pump.netlify.app/guides/freezing/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://hongcheon-pump.netlify.app/guides/inverter/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://hongcheon-pump.netlify.app/cases/hongcheon-bukbang-check-valve/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://hongcheon-pump.netlify.app/cases/hongcheon-nam-insulation/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://hongcheon-pump.netlify.app/cases/hongcheon-naechon-check-valve-inverter/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://hongcheon-pump.netlify.app/membership/</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://hongcheon-pump.netlify.app/used-motors/</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
 </urlset>

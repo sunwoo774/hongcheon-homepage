@@ -33,20 +33,5 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:#4b806d
 #cases .hub-case>img{height:auto;aspect-ratio:4/3;object-fit:cover}#cases .hub-card{border-top:3px solid #48654b;box-shadow:none}
 .hub-card-links a{min-height:44px;align-items:center}
 @media(max-width:640px){#cases>.hub-wrap>.hub-grid{display:grid!important;grid-template-columns:1fr!important;grid-auto-flow:row!important;grid-auto-columns:auto!important;overflow:visible!important}#cases .hub-case>img{height:auto!important;max-height:280px}#cases .hub-section-heading:after{content:none!important}.hc-field-strip{gap:10px}.hc-field-strip img{aspect-ratio:3/2}}
-/* Hongcheon: cobalt blue, cool gray, white. */
-#hero.hub-hero-simple{background:#f1f5fc!important}
-#hero .text-gradient{background:none!important;color:#2355ba!important;-webkit-text-fill-color:#2355ba!important}
-.hub-eyebrow,.hub-link{color:#2855a5!important}.hub-link:hover{color:#173675!important}
-.hub-button.primary,.hub-sticky a:not(.kakao){background:#2454b8!important;color:#fff!important}
-.hub-section.soft,#cta{background:#f0f3f8!important}.hub-inline-cta{background:#edf3ff!important;border-color:#cddaf2!important}
-.hub-section h2,.hub-cost-intro h2,.hub-inline-cta strong{color:#243754!important}
-.hub-note{background:#edf2fc!important;border-left-color:#4876ce!important}
-.hub-service-icon,.hub-service-list summary:before,.hub-number{color:#3766bd!important}
-.hub-card,.hub-mini,.hub-fold{border-color:#d8e0ed!important}
-.hub-mini[open]>summary{background:#eef3ff!important;color:#2454b8!important}
-.hero-media{border-color:#d6dfef!important}.hero-media-caption{color:#566781!important}
-.hc-field-strip a{color:#2855a5!important}#cases .hub-card{border-top-color:#3567ca!important}
-.hub-sticky{background:#f8fafff7!important;border-color:#d6dfef!important}
-footer{background:#eef2f8!important}footer a{color:#2855a5!important}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:#3567ca!important}
-@media(hover:hover){.hub-button.primary:hover{background:#193e8f!important}.hub-mini>summary:hover{background:#eef3ff!important}}
+.hub-sticky{background:#fafbf8f7!important;border-color:#dce3d8!important}
+footer{background:#f4f5ef!important}footer a{color:#3d634c!important}
