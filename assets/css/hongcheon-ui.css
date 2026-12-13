@@ -35,3 +35,17 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline-color:#4b806d
 @media(max-width:640px){#cases>.hub-wrap>.hub-grid{display:grid!important;grid-template-columns:1fr!important;grid-auto-flow:row!important;grid-auto-columns:auto!important;overflow:visible!important}#cases .hub-case>img{height:auto!important;max-height:280px}#cases .hub-section-heading:after{content:none!important}.hc-field-strip{gap:10px}.hc-field-strip img{aspect-ratio:3/2}}
 .hub-sticky{background:#fafbf8f7!important;border-color:#dce3d8!important}
 footer{background:#f4f5ef!important}footer a{color:#3d634c!important}
+/* 홍천 현지 작업 표시 (2026-12-13) */
+.hc-local-proof{margin:18px 0 6px;padding:16px 18px;border:1px solid #d6e3da;background:#f3f8f4;border-radius:14px;max-width:620px}
+.hc-local-proof-title{font-size:13px;font-weight:700;color:#234a39;margin:0 0 10px}
+.hc-local-proof ul{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.hc-local-proof li{font-size:14px;font-weight:650;color:#23354d;background:#fff;border:1px solid #cfdcd3;border-radius:999px;padding:5px 12px}
+.hc-local-proof-note{font-size:13px;color:#5b6b62;margin:10px 0 0;line-height:1.7;word-break:keep-all}
+.hc-local-proof-note a{color:#3d634c;font-weight:650;text-decoration:underline;text-underline-offset:3px}
+.hc-worklog{list-style:none;margin:0;padding:0;border-top:1px solid #e4e7ec;max-width:880px}
+.hc-worklog li{display:grid;grid-template-columns:72px 150px 1fr;gap:12px;align-items:baseline;padding:14px 4px;border-bottom:1px solid #e4e7ec;font-size:15px;line-height:1.7;word-break:keep-all}
+.hc-worklog .hc-when{font-size:13px;color:#7a8089;font-variant-numeric:tabular-nums}
+.hc-worklog strong{color:#234a39}
+.hc-done{margin-left:auto;margin-right:8px;font-size:11px;font-weight:700;color:#fff;background:#3d634c;border-radius:999px;padding:2px 8px;white-space:nowrap}
+.hc-done-where{font-weight:650;color:#234a39!important}
+@media(max-width:640px){.hc-worklog li{grid-template-columns:58px 1fr;gap:4px 10px}.hc-worklog li>span:last-child{grid-column:2}.hc-local-proof{padding:14px}.hc-local-proof li{font-size:13px;padding:4px 10px}.hc-done{font-size:10px;padding:2px 6px}}
