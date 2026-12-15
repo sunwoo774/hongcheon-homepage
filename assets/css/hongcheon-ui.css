@@ -66,3 +66,18 @@ footer{background:#f4f5ef!important}footer a{color:#3d634c!important}
 .hc-promise li{background:#fff;border:2px solid #f1c9ad;border-radius:14px;padding:12px 14px;font-size:13px;line-height:1.6;color:#4d565f;word-break:keep-all}
 .hc-promise b{display:block;font-size:17px;color:#d14d12;margin-bottom:2px}
 @media(max-width:640px){.hub-hero-simple h1.hc-hook{font-size:32px!important}.hc-promise{grid-template-columns:1fr;gap:8px}.hc-promise li{padding:10px 12px;display:flex;gap:10px;align-items:baseline}.hc-promise b{font-size:15px;margin:0;white-space:nowrap}}
+/* 10칸 정리 (2026-12-15) */
+.hc-sub{font-size:20px;font-weight:750;color:#17202a;margin:36px 0 8px;letter-spacing:-.02em}
+.hc-guides{margin-top:24px;padding:16px 18px;border:1px solid #e4e7ec;border-radius:14px;background:#fff}
+.hc-guides-title{font-weight:700;color:#234a39;margin:0 0 8px}
+.hc-guides ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px 18px}
+.hc-guides li{font-size:14px;word-break:keep-all}
+.hc-local-work .hub-intro{margin-bottom:12px}
+.hc-blog-more{margin-top:14px;font-size:14px;line-height:2;word-break:keep-all}
+.hc-steps{list-style:none;counter-reset:s;margin:0 0 8px;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.hc-steps li{counter-increment:s;background:#f6f8f7;border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:4px;word-break:keep-all}
+.hc-steps li::before{content:counter(s,decimal-leading-zero);font-weight:800;color:#e8581a;font-size:14px}
+.hc-steps strong{font-size:15px;color:#17202a}.hc-steps span{font-size:13px;line-height:1.7;color:#5b6168}
+#section-service{margin-top:20px}
+@media(max-width:900px){.hc-steps{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.hc-guides ul{grid-template-columns:1fr}.hc-steps{grid-template-columns:1fr}.hc-steps li{flex-direction:row;flex-wrap:wrap;gap:4px 10px;padding:12px 14px}.hc-steps span{flex-basis:100%}.hc-sub{font-size:18px;margin-top:28px}}
