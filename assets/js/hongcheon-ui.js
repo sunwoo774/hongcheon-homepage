@@ -56,3 +56,12 @@
     for (const [detail, state] of running) { state.animation.stop(); finish(detail, state.open); }
   });
 })();
+
+// 증상 칸을 열면 자가진단 영상이 소리 없이 재생되고, 닫으면 멈춥니다.
+document.querySelectorAll('details.hc-selfcheck').forEach(d => {
+  const v = d.querySelector('video');
+  if (!v) return;
+  d.addEventListener('toggle', () => {
+    if (d.open) { v.muted = true; v.play()?.catch(() => {}); } else { v.pause(); }
+  });
+});

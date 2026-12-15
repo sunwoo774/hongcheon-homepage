@@ -81,3 +81,16 @@ footer{background:#f4f5ef!important}footer a{color:#3d634c!important}
 #section-service{margin-top:20px}
 @media(max-width:900px){.hc-steps{grid-template-columns:1fr 1fr}}
 @media(max-width:640px){.hc-guides ul{grid-template-columns:1fr}.hc-steps{grid-template-columns:1fr}.hc-steps li{flex-direction:row;flex-wrap:wrap;gap:4px 10px;padding:12px 14px}.hc-steps span{flex-basis:100%}.hc-sub{font-size:18px;margin-top:28px}}
+/* 물 안 나옴 30초 자가진단 영상 (2026-12-15) */
+.hc-selfcheck[open]{grid-column:1/-1}
+.hc-video-badge{display:inline-block;margin-left:6px;font-size:11px;font-weight:700;color:#fff;background:#e8581a;border-radius:999px;padding:2px 8px;vertical-align:middle;white-space:nowrap}
+.hc-selfcheck-body{display:grid;grid-template-columns:240px 1fr;gap:20px;align-items:start;margin:6px 0 16px}
+.hc-selfcheck-video{width:100%;height:auto;aspect-ratio:9/16;border-radius:14px;background:#111;display:block}
+.hc-selfcheck-title{font-size:18px;font-weight:800;color:#17202a;margin:0}
+.hc-selfcheck-sub{font-size:13px;color:#5b6168;margin:2px 0 10px}
+.hc-selfcheck-steps{margin:0;padding:0;list-style:none;counter-reset:c;display:flex;flex-direction:column;gap:8px}
+.hc-selfcheck-steps li{counter-increment:c;position:relative;padding:10px 12px 10px 40px;background:#fff7f2;border:1px solid #f6d8c4;border-radius:12px;font-size:14px;line-height:1.7;color:#4d565f;word-break:keep-all}
+.hc-selfcheck-steps li::before{content:counter(c);position:absolute;left:12px;top:10px;width:20px;height:20px;border-radius:50%;background:#e8581a;color:#fff;font-size:12px;font-weight:800;display:grid;place-items:center}
+.hc-selfcheck-steps b{display:block;color:#17202a}
+.hc-selfcheck-warn{margin:10px 0;font-size:13px;font-weight:600;color:#b42318}
+@media(max-width:640px){.hc-selfcheck-body{grid-template-columns:1fr}.hc-selfcheck-video{max-width:260px;margin:0 auto}}
